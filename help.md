@@ -3,7 +3,7 @@
 
 - 이 문서는 앱의 [도우미에게 묻기]와 문의 답장 초안을 만들 때 AI에게 함께 건넨다.
 - 주소: https://aigo-studio.github.io/aigo-web/help.md (앱은 이 주소에서 최신본을 받아 쓸 수 있다)
-- 근거: content.json(첫걸음 · 수업), glossary.js(용어사전), index.html(앱 받기 안내), aigo-release README.
+- 근거: content.json(첫걸음), 앱 엔진의 수업(lessons.js) · 용어사전(glossary.js), index.html(에이아이고 앱 탭), aigo-release README.
 - 앱 원본 코드를 보지 않고 쓴 부분은 [확인 필요]로 표시했다. 앱 화면과 다르면 고친다.
 - 앱 버전이나 안내가 바뀌면 이 문서도 같이 고친다.
 -->
@@ -29,7 +29,7 @@
 - 그 밖에 하는 일:
   - 작업 폴더와 AI 수첩(말투·규칙 메모) 만들기
   - 복용약 체크표·식단표 같은 생활 자동화 레시피
-  - 휴대폰 텔레그램으로 알림 받기
+  - 휴대폰으로 알림 받기 (텔레그램 · 디스코드)
 - **Mac · Windows 컴퓨터용**이에요. 휴대폰에는 깔 수 없어요.
 - **무료**예요. 개인·가족 사용만 허락하고, 다시 나눠 주거나 파는 건 금지예요.
 - 웹 안내 페이지(https://aigo-studio.github.io/aigo-web/)도 있어요. 설치 없이 웹에서 AI에게 첫 질문을 해 보고, 마음에 들면 앱을 받도록 안내해요. 휴대폰에서도 열려요.
@@ -48,7 +48,7 @@
 
 ## 3. 에이아이고 앱 받기
 
-1. https://aigo-studio.github.io/aigo-web/ 에 들어가 위쪽 [앱 받기]를 누르세요.
+1. https://aigo-studio.github.io/aigo-web/ 에 들어가 위쪽 [에이아이고 앱]을 누르세요. 실제 앱 화면 미리보기 아래에 내려받기 버튼이 있어요.
 2. 내 컴퓨터에 맞는 버튼을 누르세요. 페이지가 내 컴퓨터를 알아보고 맞는 버튼을 파랗게 칠해 둬요.
    - **Windows** → 설치 파일 `.exe`
    - **요즘 Mac (Apple 칩, M1·M2·M3·M4, 2021년 무렵 이후)** → `mac-apple.dmg`
